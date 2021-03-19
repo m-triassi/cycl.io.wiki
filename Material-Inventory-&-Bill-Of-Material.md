@@ -1,11 +1,11 @@
 ### **Materials Inventory**
 
-CRUD operations for inventory Items. 
+Create - Read - Update - Delete - Search operations for inventory Items. 
 
 
 ### **Bill Of Materials**
 
-CRUD Operations for inventory items
+Create - Read - Update - Delete - Search Operations for inventory items
 
 
 ### Inventory/BOM Fields
