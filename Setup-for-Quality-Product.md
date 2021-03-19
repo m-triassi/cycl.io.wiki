@@ -11,5 +11,7 @@ Testing of our application is also of utmost importance. The testing suites used
 **Front End**
 * Cypress - End to End Testing
 * Jest - Unit Testing
+
+`br`
 **Back End**
 * Back end unit test (phpunit)
