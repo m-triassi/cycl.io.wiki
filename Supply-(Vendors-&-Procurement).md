@@ -19,3 +19,23 @@
 > 1. Status icon, shows if the stock is below minimum
 > 1. Bool flag on the inventory item
 * Auto-order when stock is below minimum amount
+
+### Supplier Fields
+* Purchase orders: Received, Pending, Deleted/Cancelled
+* Can be many
+* Supplier part number - their part number in their inventory stock
+* Lead time (in days) - how long it normally takes once the order is places to the supplier to get it into our hands
+> * We can calculate it based on history automatically
+> * Priority given to a certain supplier over the other based on
+> * Lead time
+* How much we normally order from them
+* Reorder point(minimum reorder point, maximum in stock amount)
+* Order multiples Ex: buying in bulk
+* Unit of measure + conversion to how we store
+* If numInventory gets below the min, flag is as needing to be reordered
+* Raw cost
+* Selling price 
+* Quantity in stock 
+* metadata log when things are updated in edit history of the inventory items 
+* when numInventory ++, we log if it was produced or received from a supplier and which supplier and how many units were received
+
