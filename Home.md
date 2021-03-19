@@ -9,3 +9,4 @@ To summarize, the page will be split up into the following modules:
 * Supply (Vendors & Procurement) 
 * Sales (Customer & Sales Order Tracking)
 * Accounting(Accounts Payable & Receivable) 
+* Data Fields
