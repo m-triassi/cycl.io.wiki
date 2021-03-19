@@ -1,6 +1,6 @@
 Our ERP has features that enable viewing of the Accounts Payable and Receivable. 
 
-### Add payment method to supplier form
+### Add payment method delay to supplier form
 Payment delay options for both customers and suppliers include: 
 * 30 day credit
 * 60 day credit
