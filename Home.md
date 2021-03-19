@@ -5,8 +5,7 @@ In the following page, you may find all necessary information on features and mo
 To summarize, the page will be split up into the following modules: 
 * Setup for quality product
 * UI/UX Design
-* Material Inventory 
-* Bill Of Material 
+* Material Inventory / Bill Of Material 
 * Supply (Vendors & Procurement) 
 * Sales (Customer & Sales Order Tracking)
 * Accounting(Accounts Payable & Receivable) 
