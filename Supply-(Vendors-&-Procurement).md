@@ -32,7 +32,7 @@
 * Reorder point(minimum reorder point, maximum in stock amount)
 * Order multiples Ex: buying in bulk
 * Unit of measure + conversion to how we store
-* If numInventory gets below the min, flag is as needing to be reordered
+* If number of items in the inventory gets below the min, flag is as needing to be reordered
 * Raw cost
 * Selling price 
 * Quantity in stock 
