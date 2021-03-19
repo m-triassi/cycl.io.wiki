@@ -37,5 +37,5 @@
 * Selling price 
 * Quantity in stock 
 * metadata log when things are updated in edit history of the inventory items 
-* when numInventory ++, we log if it was produced or received from a supplier and which supplier and how many units were received
+* When numInventory increases, we log if it was produced or received from a supplier and which supplier and how many units were received
 
